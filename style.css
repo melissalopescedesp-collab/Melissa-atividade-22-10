@@ -1,0 +1,39 @@
+header{
+    font-family: arial;
+    text-align: center;
+}
+main{
+    color: white;
+}
+span{
+    color: yellow;
+}
+.carros{
+    background-color: black;
+     padding: 30px;
+     margin: 20px;
+     border-radius: 5px;
+     font-family: arial;
+     display: center;
+    justify-content: center;
+}
+.Bicicletas{
+    background-color: black;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 5px;
+    font-family: arial;
+    display: center;
+}
+p{
+    color: gray;
+}
+a{
+    background-color: yellow;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
